@@ -28,12 +28,7 @@ const Calculator = () => {
         <button onClick={()=>setValue(value + ".")}>.</button>
         <button onClick={()=>setValue(value + "/")}>/</button>
         <button class="btn-e" onClick={()=>setValue(eval(value).toString())}>=</button>
-
-
-
-
      </div>
-
     </div>
   )
 }
